@@ -4,7 +4,8 @@
 Slow on Monday (remake entry).
 
 Deterministic program/v1 text entry: writes one funny line, in the
-coffee machine's own voice, excusing its Monday-morning slowness to
+coffee machine's own voice, blaming its Monday-morning slowness on
+the drinker's own motivation, one resentful drip at a time, to
 $MAKEFUN_OUTPUT_DIR/entry.txt (fallback: /output/entry.txt).
 Standard library only; no randomness, no input, no network.
 """
